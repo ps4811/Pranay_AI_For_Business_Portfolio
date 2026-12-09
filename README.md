@@ -8,6 +8,7 @@ Through this course, I gained hands-on experience with various machine learning 
 In my professional role as a Business Data Analyst, I work with business reporting, customer information, reservation data and technology systems. I plan to apply what I learned by exploring AI solutions for analyzing customer feedback, identifying patterns in business data, improving reporting processes and supporting better decision-making. These projects gave me a solid foundation to further explore artificial intelligence and apply machine learning techniques to solve real-world business problems.
 AI Statement <br>
 Generative AI tools were used as learning and development assistants throughout these projects. I used them to clarify machine learning concepts, understand Python code, troubleshoot errors and improve my understanding of different algorithms and techniques. They also helped me review results and organize explanations. I ran the code in Google Colab, reviewed the outputs and used the results to understand how the models performed. AI supported my learning process, while the assignments gave me practical experience applying and evaluating the concepts.
+
 Projects completed in this course:<br>
 Project 1 Chapter 1: Machine Learning Review<br>
 Project 2 Chapter 3: Classification<br>
